@@ -1,0 +1,32 @@
+/*
+ * Kleuren rechtstreeks van de twee referentiepagina's.
+ * Zorgstandaard Dementie: bes #A11D5B, roze band #F6D0DE, mint #C6E5E8.
+ * Levenspad Dementie: teal #216260, diep #213B4A, blad #80C28F,
+ * Het gele accent is het bes (#A11D5B), lichter gemaakt tot roze (#D08EAD).
+ * Oranje #EF7D17, lucht #EEF7F8.
+ * Niet zelf gemengd en niet verzonnen.
+ */
+
+@theme {
+  --color-paper: #ffffff;
+  --color-sheet: #ffffff;
+  --color-sand: #f6d0de;
+  --color-blush: #c6e5e8;
+  --color-sky: #eef7f8;
+  --color-line: #c6e5e8;
+  --color-sage: #216260;
+  --color-sage-deep: #213b4a;
+  --color-ink: #213b4a;
+  --color-muted: #6e6e6e;
+  --color-berry: #a11d5b;
+  --color-heading: #a11d5b;
+  --color-orange: #ef7d17;
+  --color-sun: #d08ead;
+  --color-leaf: #80c28f;
+  --color-clay: #ef7d17;
+  --color-clay-deep: #a11d5b;
+  --color-clay-press: #213b4a;
+  --color-num: #216260;
+  --font-sans: "Open Sans", "Segoe UI", sans-serif;
+  --font-serif: "Finlandica", "Segoe UI", sans-serif;
+}
