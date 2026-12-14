@@ -1,7 +1,7 @@
 :root {
-  --bg: #000000;
-  --title: #fcfcfc;
-  --white: #ffffff;
+  --bg: #F6D0DE;
+  --title: #213B4A;
+  --white: #213B4A;
   --text-footnote: 0.9375rem; /* 15 — iOS Subhead */
   --text-body: 1.0625rem; /* 17 — iOS Body */
   --text-title: 1.25rem; /* 20 — iOS Title 3 */
@@ -29,7 +29,7 @@ body {
   margin: 0;
   min-height: 100%;
   background: var(--bg);
-  color: var(--white);
+  color: #213B4A;
 }
 
 html {
@@ -196,7 +196,7 @@ h1 {
 .muted {
   display: inline-flex;
   align-items: center;
-  color: var(--white);
+  color: #213B4A;
   opacity: 0.5;
   font-size: 1em;
   font-weight: var(--weight-regular);
@@ -220,7 +220,7 @@ h1 {
 .add-text {
   display: inline-flex;
   align-items: center;
-  color: var(--white);
+  color: #213B4A;
   font-size: 1em;
   font-weight: var(--weight-medium);
   letter-spacing: normal;
@@ -283,7 +283,7 @@ html.device-desktop .content-desktop {
 
 .desktop-note {
   margin: 0;
-  color: rgba(255, 255, 255, 0.5);
+  color: #6e6e6e;
   text-align: center;
   text-wrap: balance;
 }
@@ -294,17 +294,17 @@ html.device-desktop .content-desktop {
   justify-content: center;
   padding: 10px 20px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
+  background: #216260;
   box-shadow:
     inset 0 2px 1px -1px rgba(255, 255, 255, 0.25),
     inset 0 -2px 1px -1px rgba(255, 255, 255, 0.25);
-  color: var(--white);
+  color: #213B4A;
   font-weight: var(--weight-medium);
   text-decoration: none;
 }
 
 .desktop-open:hover {
-  background: rgba(255, 255, 255, 0.16);
+  background: #213B4A;
 }
 
 html.device-tablet .page {
@@ -372,4 +372,23 @@ html.device-tablet .loc-ipad {
   html.device-phone .content {
     justify-content: center;
   }
+}
+
+
+.mark {
+  width: 160px;
+  height: 160px;
+  margin: 12px auto 8px;
+  border-radius: 36px;
+}
+
+.powered-brand {
+  color: #A11D5B;
+  font-weight: 600;
+}
+
+.desktop-open {
+  color: #ffffff !important;
+  border-radius: 999px;
+  padding: 12px 18px;
 }
