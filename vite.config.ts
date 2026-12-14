@@ -155,7 +155,18 @@ export default defineConfig(({ command, isPreview }) => ({
     appEnvPlugin(),
     grokPwaPlugin(),
     tailwindcss(),
-    tanstackStart(),
+    tanstackStart({
+      prerender: {
+        enabled: true,
+        autoStaticPathsDiscovery: true,
+      },
+      spa: {
+        enabled: true,
+        prerender: {
+          outputPath: "/index.html",
+        },
+      },
+    }),
     ...(command === "build" || isPreview
       ? [
           nitro({
